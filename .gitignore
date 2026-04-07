@@ -1,0 +1,11 @@
+./.idea/
+
+./data/
+./eval/
+./kaist_eval/
+
+*.pyc
+
+./demo.py
+./demo_video.py
+./my_test.py
